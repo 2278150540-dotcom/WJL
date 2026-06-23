@@ -13,7 +13,7 @@ Python Web 记账工具，基于 Streamlit + SQLite3，零额外依赖。
 
 餐饮 | 交通 | 购物 | 娱乐 | 居住 | 其他
 
-## 启动 123
+## 启动
 
 ```bash
 pip install streamlit
